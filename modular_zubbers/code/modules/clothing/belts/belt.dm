@@ -46,7 +46,7 @@
 	inhand_icon_state = "hyuplush"
 	worn_icon = 'modular_zubbers/icons/mob/clothing/belts/belts.dmi'
 	worn_icon_state = "hyuplushworn"
-	storage_type = /dastum/storage/mothpack
+	storage_type = /datum/storage/mothpack
 
 /obj/item/storage/belt/mothpack/astra_plush
 	name = "stuffable stardust moth plush"
